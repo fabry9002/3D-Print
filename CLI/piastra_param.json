@@ -1,0 +1,55 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": { "name": "width", "expression": "60 mm" }
+    },
+    {
+      "command": "parameters.add",
+      "params": { "name": "height", "expression": "40 mm" }
+    },
+    {
+      "command": "parameters.add",
+      "params": { "name": "thickness", "expression": "10 mm" }
+    },
+    {
+      "command": "parameters.add",
+      "params": { "name": "hole_d", "expression": "12 mm" }
+    },
+    {
+      "command": "sketch.create",
+      "params": { "plane": "XY" }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": { "p0": [0, 0], "p1": ["width", "height"] }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": { "distance": "thickness" }
+    },
+    {
+      "command": "sketch.create",
+      "params": { "plane": "XY" }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": ["width / 2", "height / 2"],
+        "diameter": "hole_d"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": { "distance": "thickness", "operation": "cut" }
+    }
+  ]
+}

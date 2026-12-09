@@ -1,0 +1,56 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[italian]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, patterns}
+\usepackage[margin=25mm]{geometry}
+
+% valori generati da genera_tikz.py: testo, tabelle e figure restano coerenti
+\input{figure/parametri.tex}
+
+\title{Filetti stampati FDM: geometria e parametri}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Profilo base della vite}
+
+Il profilo \`e definito da passo $P = \FilP$~mm, semiangolo $\alpha = \FilAlpha^\circ$,
+piatto di cresta $f_c = \FilFc$~mm e piatto di fondo $f_r = \FilFr$~mm.
+Altezza e base del dente ne derivano:
+\begin{equation}
+  H = \frac{P}{2\tan\alpha} = \FilH~\text{mm}, \qquad
+  h_1 = H - \frac{f_c + f_r}{2\tan\alpha} = \FilHuno~\text{mm}, \qquad
+  b = P - f_r = \FilB~\text{mm}.
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \input{figure/profilo_vite.tex}
+  \caption{Profilo base della vite in sezione assiale, in scala.}
+\end{figure}
+
+\section{Accoppiamento}
+
+Con gioco sui fianchi $c_n = \FilCn$~mm e gioco radiale $c_r = \FilCr$~mm
+la madrevite ha cresta $f_{c,m} = \FilFcm$~mm, fondo $f_{r,m} = \FilFrm$~mm
+e l'impegno radiale vale $h_e = h_1 - c_r = \FilHe$~mm.
+
+\begin{figure}[htbp]
+  \centering
+  \input{figure/accoppiamento.tex}
+  \caption{Accoppiamento vite--madrevite in sezione assiale, in scala.}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \input{figure/tabella_parametri.tex}
+  \caption{Parametri liberi e grandezze derivate.}
+\end{table}
+
+\end{document}

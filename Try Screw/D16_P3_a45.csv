@@ -1,0 +1,13 @@
+name,unit,expression,value,comment,favorite
+D_nominale,mm,16,16,,false
+Passo,mm,3,3,,false
+Alpha_dente,deg,45,45,,false
+H_dente,mm,1,1,,false
+L_Base,mm,2.5,2.5,,false
+Gioco_Radiale,mm,0.24,0.24,,false
+Smusso,mm,0.5,0.5,,false
+H_cilindro,mm,10,10,,false
+D_nocciolo,mm,D_nominale-2*H_dente,14,,false
+L_cresta,mm,L_Base-2*H_dente/tan(Alpha_dente),0.5,,false
+Giri,,(H_cilindro-2*Smusso-L_Base)/Passo,2.16666666667,,false
+Raccordo_filetto,mm,L_cresta/tan(Alpha_dente),0.5,,false

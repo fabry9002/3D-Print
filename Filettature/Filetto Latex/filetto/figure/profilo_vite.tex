@@ -1,0 +1,50 @@
+% Generato da genera_tikz.py: non modificare a mano, rigenerare.
+% Richiede: \usetikzlibrary{arrows.meta, patterns}
+\begin{tikzpicture}[x=8.80000mm, y=8.80000mm, font=\small,
+  profilo/.style={line width=0.8pt},
+  quota/.style={line width=0.3pt, {Latex[length=1.8mm,width=1.1mm]}-{Latex[length=1.8mm,width=1.1mm]}},
+  quota1/.style={line width=0.3pt, -{Latex[length=1.8mm,width=1.1mm]}},
+  richiamo/.style={line width=0.2pt},
+  asse/.style={line width=0.25pt, dash pattern=on 6pt off 2pt on 1pt off 2pt},
+  costruzione/.style={line width=0.3pt, dashed},
+  sezvite/.style={pattern=north east lines, pattern color=black!45},
+  sezmadre/.style={pattern=north west lines, pattern color=black!45},
+]
+% sezione della vite
+\fill[sezvite] (-3.75000,1.08253) -- (-3.12500,0.00000) -- (-1.87500,0.00000) -- (-0.31250,2.70633) -- (0.31250,2.70633) -- (1.87500,0.00000) -- (3.12500,0.00000) -- (4.68750,2.70633) -- (5.31250,2.70633) -- (6.87500,0.00000) -- (8.12500,0.00000) -- (8.75000,1.08253) -- (8.75000,-1.76435) -- (-3.75000,-1.76435) -- cycle;
+\draw[profilo] (-3.75000,1.08253) -- (-3.12500,0.00000) -- (-1.87500,0.00000) -- (-0.31250,2.70633) -- (0.31250,2.70633) -- (1.87500,0.00000) -- (3.12500,0.00000) -- (4.68750,2.70633) -- (5.31250,2.70633) -- (6.87500,0.00000) -- (8.12500,0.00000) -- (8.75000,1.08253);
+% triangolo fondamentale
+\draw[costruzione] (-2.50000,-1.08253) -- (0,3.24760) -- (2.50000,-1.08253) -- cycle;
+% angolo alfa, quotato come angolo opposto al vertice sopra l'apice
+\draw[richiamo] (0,3.24760) -- (0,5.02032);
+\draw[costruzione] (0,3.24760) -- (0.88636,4.78282);
+\draw[quota] (0,3.24760) ++(60.000:1.36364) arc[start angle=60.000, end angle=90, radius=1.36364];
+\node[anchor=south west, inner sep=1pt] at (0.38235,4.67453) {$\alpha$};
+% H a sinistra
+\draw[richiamo] (0.00000,3.24760) -- (-4.88636,3.24760);
+\draw[richiamo] (-2.50000,-1.08253) -- (-4.88636,-1.08253);
+\draw[quota] (-4.65909,-1.08253) -- (-4.65909,3.24760) node[midway, left] {$H$};
+% h1 a destra
+\draw[richiamo] (5.31250,2.70633) -- (9.88636,2.70633);
+\draw[richiamo] (6.87500,0.00000) -- (9.88636,0.00000);
+\draw[quota] (9.65909,0.00000) -- (9.65909,2.70633) node[midway, right] {$h_1$};
+% f_c sulla cresta del dente in x = P
+\draw[richiamo] (4.68750,2.70633) -- (4.68750,3.72906);
+\draw[richiamo] (5.31250,2.70633) -- (5.31250,3.72906);
+\draw[quota1] (4.11932,3.50178) -- (4.68750,3.50178);
+\draw[quota1] (5.88068,3.50178) -- (5.31250,3.50178);
+\draw[richiamo] (4.68750,3.50178) -- (5.31250,3.50178);
+\node[right, inner sep=1pt, fill=white] at (5.88068,3.50178) {$f_c$};
+% f_r sul fondo in x = P/2
+\draw[quota] (1.87500,0.79545) -- (3.12500,0.79545) node[midway, above] {$f_r$};
+% b e P sotto la sezione
+\draw[richiamo] (-1.87500,0.00000) -- (-1.87500,-2.67344);
+\draw[richiamo] (1.87500,0.00000) -- (1.87500,-2.67344);
+\draw[quota] (-1.87500,-2.44617) -- (1.87500,-2.44617) node[midway, below] {$b$};
+\draw[richiamo] (-2.50000,0.00000) -- (-2.50000,-3.80980);
+\draw[richiamo] (2.50000,0.00000) -- (2.50000,-3.80980);
+\draw[quota] (-2.50000,-3.58253) -- (2.50000,-3.58253) node[midway, below] {$P$};
+% asse del filetto
+\draw[asse, -{Latex[length=1.8mm]}] (-3.75000,-4.71890) -- (8.75000,-4.71890) node[right] {asse};
+\node[fill=white, inner sep=1pt] at (7.50000,-1.42344) {vite};
+\end{tikzpicture}

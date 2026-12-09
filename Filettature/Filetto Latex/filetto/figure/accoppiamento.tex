@@ -1,0 +1,52 @@
+% Generato da genera_tikz.py: non modificare a mano, rigenerare.
+% Richiede: \usetikzlibrary{arrows.meta, patterns}
+\begin{tikzpicture}[x=8.80000mm, y=8.80000mm, font=\small,
+  profilo/.style={line width=0.8pt},
+  quota/.style={line width=0.3pt, {Latex[length=1.8mm,width=1.1mm]}-{Latex[length=1.8mm,width=1.1mm]}},
+  quota1/.style={line width=0.3pt, -{Latex[length=1.8mm,width=1.1mm]}},
+  richiamo/.style={line width=0.2pt},
+  asse/.style={line width=0.25pt, dash pattern=on 6pt off 2pt on 1pt off 2pt},
+  costruzione/.style={line width=0.3pt, dashed},
+  sezvite/.style={pattern=north east lines, pattern color=black!45},
+  sezmadre/.style={pattern=north west lines, pattern color=black!45},
+]
+% sezioni
+\fill[sezvite] (-3.75000,1.08253) -- (-3.12500,0.00000) -- (-1.87500,0.00000) -- (-0.31250,2.70633) -- (0.31250,2.70633) -- (1.87500,0.00000) -- (3.12500,0.00000) -- (4.68750,2.70633) -- (5.31250,2.70633) -- (6.87500,0.00000) -- (8.12500,0.00000) -- (8.75000,1.08253) -- (8.75000,-0.90909) -- (-3.75000,-0.90909) -- cycle;
+\fill[sezmadre] (-3.75000,1.38253) -- (-3.03840,0.15000) -- (-3.03840,0.15000) -- (-1.96160,0.15000) -- (-0.39910,2.85633) -- (0.39910,2.85633) -- (1.96160,0.15000) -- (1.96160,0.15000) -- (3.03840,0.15000) -- (4.60090,2.85633) -- (5.39910,2.85633) -- (6.96160,0.15000) -- (6.96160,0.15000) -- (8.03840,0.15000) -- (8.75000,1.38253) -- (8.75000,4.67451) -- (-3.75000,4.67451) -- cycle;
+\draw[profilo] (-3.75000,1.08253) -- (-3.12500,0.00000) -- (-1.87500,0.00000) -- (-0.31250,2.70633) -- (0.31250,2.70633) -- (1.87500,0.00000) -- (3.12500,0.00000) -- (4.68750,2.70633) -- (5.31250,2.70633) -- (6.87500,0.00000) -- (8.12500,0.00000) -- (8.75000,1.08253);
+\draw[profilo] (-3.75000,1.38253) -- (-3.03840,0.15000) -- (-3.03840,0.15000) -- (-1.96160,0.15000) -- (-0.39910,2.85633) -- (0.39910,2.85633) -- (1.96160,0.15000) -- (1.96160,0.15000) -- (3.03840,0.15000) -- (4.60090,2.85633) -- (5.39910,2.85633) -- (6.96160,0.15000) -- (6.96160,0.15000) -- (8.03840,0.15000) -- (8.75000,1.38253);
+% c_n normale al fianco sinistro del dente in x = 0
+\draw[quota1] (-0.55839,1.14407) -- (-1.05045,1.42816);
+\draw[quota1] (-1.67241,1.78726) -- (-1.18035,1.50316);
+\draw[richiamo] (-1.05045,1.42816) -- (-1.18035,1.50316);
+\node[above left, inner sep=1pt, fill=white] at (-1.67241,1.78726) {$c_n$};
+% c_r sul fondo in x = -P/2
+\draw[quota1] (-2.50000,-0.56818) -- (-2.50000,0.00000);
+\draw[quota1] (-2.50000,0.71818) -- (-2.50000,0.15000);
+\draw[richiamo] (-2.50000,0.00000) -- (-2.50000,0.15000);
+\node[right, inner sep=1pt, fill=white] at (-2.50000,-0.56818) {$c_r$};
+% c_r sulla cresta in x = 0
+\draw[quota1] (0.00000,2.13815) -- (0.00000,2.70633);
+\draw[quota1] (0.00000,3.42451) -- (0.00000,2.85633);
+\draw[richiamo] (0.00000,2.70633) -- (0.00000,2.85633);
+\node[above, inner sep=1pt, fill=white] at (0.00000,3.42451) {$c_r$};
+% f_c,m sulla cresta del dente della madrevite in x = P/2, quotata sotto
+\draw[richiamo] (1.96160,0.15000) -- (1.96160,-0.68182);
+\draw[richiamo] (3.03840,0.15000) -- (3.03840,-0.68182);
+\draw[quota] (1.96160,-0.45455) -- (3.03840,-0.45455) node[midway, below, inner sep=1pt, fill=white] {$f_{c,m}$};
+% f_r,m sul fondo della madrevite in x = P
+\draw[richiamo] (4.60090,2.85633) -- (4.60090,3.76542);
+\draw[richiamo] (5.39910,2.85633) -- (5.39910,3.76542);
+\draw[quota] (4.60090,3.53815) -- (5.39910,3.53815) node[midway, above, inner sep=1pt, fill=white] {$f_{r,m}$};
+% h1 e he a destra, distanziate in base alla larghezza delle etichette
+\draw[richiamo] (5.31250,2.70633) -- (11.11364,2.70633);
+\draw[richiamo] (6.87500,0.00000) -- (9.77273,0.00000);
+\draw[richiamo] (8.03840,0.15000) -- (11.11364,0.15000);
+\draw[quota] (9.54545,0.00000) -- (9.54545,2.70633) node[midway, right] {$h_1$};
+\draw[quota] (10.88636,0.15000) -- (10.88636,2.70633) node[midway, right] {$h_e$};
+% etichette dei pezzi
+\node[fill=white, inner sep=1pt, anchor=west] at (-3.52273,4.21997) {madrevite};
+\node[fill=white, inner sep=1pt, anchor=east] at (8.52273,-0.56818) {vite};
+% asse
+\draw[asse, -{Latex[length=1.8mm]}] (-3.75000,-2.04545) -- (8.75000,-2.04545) node[right] {asse};
+\end{tikzpicture}
