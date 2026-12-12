@@ -1,0 +1,14 @@
+{
+  "source": "Rect_45x10_R3.sc",
+  "prefix": "Rct_",
+  "configs": {
+    "bam": {"h": "7", "parametrotesto": "BAM"},
+    "scuola": {"h": "7", "parametrotesto": "SCUOLA"},
+    "cailucca": {"h": "6", "parametrotesto": "CAI LUCCA"},
+    "cane": {"h": "7", "parametrotesto": "CANE"},
+    "delre": {"h": "7", "parametrotesto": "DEL RE"},
+    "otto": {"h": "7", "parametrotesto": "OTTO"},
+    "sassi": {"h": "7", "parametrotesto": "SASSI"},
+    "parkside": {"h": "6", "parametrotesto": "PARKSIDE"}
+  }
+}
